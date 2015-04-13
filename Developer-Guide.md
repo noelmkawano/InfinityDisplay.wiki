@@ -1,9 +1,5 @@
 # The Infinity Display Developer Guide
 
-# The Infinity Display
-
-<img src="infdis.jpg" width="500px"/>
-
 ## Overview
 
 This is a web application that collects parameter values for a LED display.
@@ -14,8 +10,6 @@ The current version will ask a user for four values:
   * Wave form opacity
   * Sound reactive sensitivity
   * Trail effect intensity
-
-<img src="submitpage.JPG" width="500px"/>
 
 These values are then packaged into a text file that is then read by the device driving the LEDs. To use this, the user must have both IntelliJ and Processing installed. A physical LED display is not required to develop code for this project. Animations can be simulated using a Processing GUI.
 
