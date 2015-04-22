@@ -1,6 +1,12 @@
-# The Infinity Display Developer Guide
-
 ## Overview
+The system must focus on simplicity! Users will be using this application in either an altered state or in a very disruptive environment. Limiting inputs and exploring visual aids should be the strong suit of this app.
+
+## Installing
+This open source web application can be forked from the 
+
+## Development Environment
+
+## Code Conventions
 
 This is a web application that collects parameter values for a LED display.
 
