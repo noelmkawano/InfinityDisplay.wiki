@@ -1,6 +1,8 @@
-# Infinity Display User Guide
+# Welcome to the Party!
 
 Go to this website: http://www.infdisplay.com/
+
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/homepage2.JPG)
 
 If you want to join the party press play.
 
