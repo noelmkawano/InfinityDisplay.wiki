@@ -4,18 +4,22 @@ Go to this website: http://www.infdisplay.com/
 
 ![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/homepage2.JPG)
 
-If you want to join the party press play.
+To get started click on the center text. This will bring you to the Play page where you will be asked to enter the name of your unique animation, the animation file you'd like to use, and various parameters that alter the animation.
 
-This takes you to a page that lets you control the Infinity Display's parameters.
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/play2.JPG)
 
-Equalizer: generates bars that measure frequency bands of current music.
+The animation files provided are:
+* Equalizer: generates bars that measure frequency bands of current music
+* Waveform: generates an oscilloscope-like wave (best with a strong base)
+* Movie for loaded video files
 
-Wave form: generates an oscilloscope-like wave (best for strong base).
+As a user you can alter these animations through the following entries
+* Opacity: brightness
+* Gain: sound reactive sensitivity
+* Text: overlay of scrolling text
 
-Sensitivity: control the intensity of the reaction to the two animations above.
+Futher interaction can be implemented by checking off anyone of the checkboxes, adding a mixed color scheme to the animations. A side application is the Kinect camera feature that maps your body to a stick figure on the display.
 
-Trail: control the intensity of a ghost effect  to the two animations above.
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/history1.JPG)
 
-The expected values are given. Any values higher than the expected will cap.
-
-Press submit and enjoy the show!
+Pre established animations are saved on the history page for returning users. This will be changed into a ranking system that publishes animations based on popularity.
