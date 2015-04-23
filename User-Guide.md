@@ -11,7 +11,7 @@ To get started click on the center text. This will bring you to the Play page wh
 The animation files provided are:
 * Equalizer: generates bars that measure frequency bands of current music
 * Waveform: generates an oscilloscope-like wave (best with a strong base)
-* Movie for loaded video files
+* Movie: generates a loaded video file
 
 As a user you can alter these animations through the following entries
 * Opacity: brightness
