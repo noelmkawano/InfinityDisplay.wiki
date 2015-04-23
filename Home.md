@@ -1,4 +1,6 @@
-Welcome to the InfinityDisplay wiki!
+## Welcome to the InfinityDisplay wiki!
+
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/hard.jpg)
 
 My name is Noel Kawano and I am the creator of the Infinity Display! This piece of hardware incorporates two subjects, infinity mirrors and light emitting diode (LED) matrices. 
 
