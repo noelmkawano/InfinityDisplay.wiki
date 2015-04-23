@@ -1,33 +1,33 @@
 ## Overview
-The system must focus on simplicity! Users will be using this application in either an altered state or in a very disruptive environment. Limiting inputs and exploring visual aids should be the strong suit of this app.
+The system must focus on simplicity! Users will be using this application in either an altered state and/or in a very disruptive environment. Limiting inputs and exploring visual aids should be the strong suit of this application.
 
 ## Installing
-This open source web application can be forked from the 
+In order to run this application following steps below:
 
-## Development Environment
+1. Install a coding environment. This repo was developed under IntelliJ IDEA 14.0.3
+   * You can download IntelliJ [here](https://www.jetbrains.com/idea/download/).
 
-## Code Conventions
+2. Install the local GitHub and GitShell software.
+   * You can download the local GitHub and GitShell client [here](https://windows.github.com/).
 
-This is a web application that collects parameter values for a LED display.
+3. Fork the [InfinityDisplay repository](https://github.com/noelmkawano/InfinityDisplay).
 
-The current version will ask a user for four values:
+4. Copy the repo into your local drive using the GitHub app.
 
-  * Equalizer opacity
-  * Wave form opacity
-  * Sound reactive sensitivity
-  * Trail effect intensity
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/githubclone.JPG)
 
-These values are then packaged into a text file that is then read by the device driving the LEDs. To use this, the user must have both IntelliJ and Processing installed. A physical LED display is not required to develop code for this project. Animations can be simulated using a Processing GUI.
+5. Open IntelliJ and import the project directory. 
 
-## Features
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/import.JPG)
 
-The Infinity Display provides the following features:
+6. In GitShell follow the same directory and test the application.
 
-  * Visual and interactive stimulation
-  * Communication between two programs
-  * Remote access
-  * Blindness
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/activatortest.JPG)
 
-## Version information
+7. Start the Play Runtime.
 
-Play 2.3.7, Bootstrap 3.3.2
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/activatorrun.JPG)
+
+8. Open a browser and access the webapp home page from url(http://localhost:9000)
+
+![](https://github.com/noelmkawano/InfinityDisplay/blob/master/doc/local.JPG)
